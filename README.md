@@ -69,13 +69,4 @@
 
 ---
 
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=madhu-kunwar&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhu-kunwar&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</p>
-
----
-
 <p align="center">📫 Open to full-stack and frontend roles. The best way to reach me is <a href="mailto:madhukunwar168@gmail.com">email</a>.</p>
