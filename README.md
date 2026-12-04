@@ -63,7 +63,7 @@
 | **[LiquorERP](https://github.com/madhu-kunwar/liquor-store)** | Inventory and store management for liquor retail: case/pack/bottle units, suppliers, purchase orders, sales and low-stock alerts | Next.js, NestJS, PostgreSQL, Turborepo |
 | **[High Spirit Treks](https://github.com/madhu-kunwar/all-nepal-treks)** | Trekking-agency website with an immersive homepage, package pages, a five-step trip planner and a travel guide | Next.js 15, Tailwind 4, React Three Fiber |
 | **[TableTap](https://github.com/madhu-kunwar/tabletap-smart-restaurant)** | Smart restaurant app with QR table ordering, menu, orders and analytics (team project) | React, Node.js, Express, MongoDB, Docker |
-| **Homie College LMS** · [live](https://homie-clz.vercel.app/) | Learning management system with Teacher, Parent, Student and Admin roles, courses and enrollment tracking | React, Node.js, Prisma, MongoDB |
+| **[Homie College LMS](https://github.com/madhu-kunwar/ModelClz)** · [live](https://homie-clz.vercel.app/) | Learning management system with Teacher, Parent, Student and Admin roles, courses and enrollment tracking | React, Node.js, Prisma, MongoDB |
 | **[ClimateGrow](https://github.com/madhu-kunwar/climategrow)** · [live](https://climategrow.vercel.app/) | Climate dashboard with a trained model to help farmers plan crops | React, Python, Express, Prisma |
 | **[Circle Sync](https://github.com/madhu-kunwar/CirlceSync)** · [live](https://sync-in-circle-frontend.vercel.app/) | Social platform with follows, activity feed and secure auth | React, Node.js, MongoDB |
 
